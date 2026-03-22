@@ -1,0 +1,264 @@
+{
+  "clinic": {
+    "name": "[CLINIC_NAME]",
+    "city": "[CITY]",
+    "phone": "[PHONE]",
+    "whatsapp": "[WHATSAPP]",
+    "logo": "/images/logo-placeholder.svg",
+    "heroImage": "/images/hero-placeholder.svg",
+    "address": "123 Main Street, [CITY], [STATE], [ZIP]",
+    "email": "hello@[CLINIC_NAME].com",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019571145421!2d-122.42067968468114!3d37.779026779758896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c5f6a3f41%3A0x8f1c6d6e6d6e6d6e!2sDental%20Clinic!5e0!3m2!1sen!2sus!4v1710000000000!5m2!1sen!2sus"
+  },
+  "seo": {
+    "title": "[CLINIC_NAME] | Best Dentist in [CITY]",
+    "description": "Book trusted, painless, and affordable dental care at [CLINIC_NAME] in [CITY].",
+    "keywords": [
+      "best dentist in [CITY]",
+      "dental clinic [CITY]",
+      "root canal [CITY]",
+      "teeth whitening [CITY]"
+    ],
+    "siteUrl": "https://example.com",
+    "openGraphImage": "/images/hero-placeholder.svg"
+  },
+  "navigation": [
+    { "label": "Home", "href": "#home" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Smile Gallery", "href": "#smile-gallery" },
+    { "label": "Reviews", "href": "#reviews" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "h1Template": "Best Dentist in [CITY]",
+    "subheadline": "Providing painless and affordable dental care for you and your family.",
+    "trustSentence": "Trusted by 2500+ happy patients.",
+    "primaryCtaLabel": "Book Appointment",
+    "secondaryCtaLabel": "Chat on WhatsApp",
+    "badges": [
+      "4.9 Google Rating",
+      "10+ Years Experience",
+      "Certified Dental Specialist",
+      "2500+ Happy Patients"
+    ]
+  },
+  "stats": [
+    { "label": "Years Experience", "value": "[YEARS_EXPERIENCE]+", "icon": "clock" },
+    { "label": "Happy Patients", "value": "5000+", "icon": "patients" },
+    { "label": "Modern Equipment", "value": "Advanced Tools", "icon": "equipment" },
+    { "label": "Emergency Dental Care", "value": "Available", "icon": "emergency" }
+  ],
+  "doctor": {
+    "name": "[DOCTOR_NAME]",
+    "lastName": "[LAST_NAME]",
+    "experience": "[YEARS_EXPERIENCE]",
+    "qualification": "BDS, MDS",
+    "image": "/images/doctor-placeholder.jpg",
+    "bio": "Dr. [DOCTOR_NAME] is a highly experienced dental professional dedicated to providing comfortable, high-quality dental care. With over [YEARS_EXPERIENCE] years of clinical experience, Dr. [LAST_NAME] has helped thousands of patients achieve healthy, confident smiles. Specializing in preventive and restorative dentistry, the clinic focuses on painless treatments and modern dental technology."
+  },
+  "services": [
+    {
+      "title": "Root Canal Treatment",
+      "description": "Relieve tooth pain quickly with advanced painless root canal procedures.",
+      "icon": "root-canal",
+      "image": "/images/services/root-canal-placeholder.jpg"
+    },
+    {
+      "title": "Dental Implants",
+      "description": "Replace missing teeth with secure and natural-looking implant solutions.",
+      "icon": "implant",
+      "image": "/images/services/dental-implants-placeholder.jpg"
+    },
+    {
+      "title": "Teeth Whitening",
+      "description": "Brighten your smile safely with professional whitening treatment.",
+      "icon": "whitening",
+      "image": "/images/services/teeth-whitening-placeholder.jpg"
+    },
+    {
+      "title": "Braces and Aligners",
+      "description": "Correct alignment comfortably with modern orthodontic options.",
+      "icon": "aligners",
+      "image": "/images/services/braces-aligners-placeholder.jpg"
+    },
+    {
+      "title": "Tooth Extraction",
+      "description": "Gentle and precise extractions with post-care guidance.",
+      "icon": "extraction",
+      "image": "/images/services/tooth-extraction-placeholder.jpg"
+    },
+    {
+      "title": "Mouth Odour Treatment",
+      "description": "Removing all smell and bad odour from your mouth.",
+      "icon": "extraction",
+      "image": "/images/services/mouth-odour-placeholder.jpg"
+    },
+    {
+      "title": "Dental Cleaning",
+      "description": "Routine cleaning and polishing for healthier gums and fresher breath.",
+      "icon": "cleaning",
+      "image": "/images/services/dental-cleaning-placeholder.jpg"
+    }
+  ],
+  "gallery": {
+    "title": "Real Patient Smile Transformations",
+    "caption": "Smile Makeover Case",
+    "ctaLabel": "See How We Can Transform Your Smile",
+    "items": [
+      {
+        "beforeImage": "/images/before-1.svg",
+        "afterImage": "/images/after-1.svg",
+        "alt": "Smile transformation case one"
+      },
+      {
+        "beforeImage": "/images/before-2.svg",
+        "afterImage": "/images/after-2.svg",
+        "alt": "Smile transformation case two"
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "eyebrow": "Why Choose Us",
+    "title": "Why Choose [CLINIC_NAME] Dental Clinic?",
+    "subtitle": "We combine clinical expertise, modern dentistry, and a patient-first approach to make every visit feel reassuring, precise, and comfortable.",
+    "panelTitle": "Care That Feels Reassuring From Day One",
+    "panelDescription": "Explore the reasons families choose our clinic for painless treatment, modern dentistry, and warm long-term support.",
+    "ctaLabel": "Book Your Visit",
+    "ctaHref": "#appointment",
+    "items": [
+      {
+        "title": "Highly Experienced Dentist",
+        "description": "Our clinic is led by an experienced dental professional with advanced training across preventive, restorative, and cosmetic dentistry, helping patients feel confident they are in skilled hands.",
+        "icon": "experience"
+      },
+      {
+        "title": "Advanced Dental Technology",
+        "description": "We use modern diagnostics and precision-driven tools to support accurate treatment planning, smoother procedures, and more predictable results.",
+        "icon": "technology"
+      },
+      {
+        "title": "Accuracy in Diagnosis",
+        "description": "Every treatment begins with careful evaluation, clear explanation, and personalized recommendations so patients receive care that fits their exact dental needs.",
+        "icon": "accuracy"
+      },
+      {
+        "title": "Excellence in Treatment",
+        "description": "We focus on delivering quality, long-lasting treatment with careful planning, reliable materials, and attention to detail at every stage of care.",
+        "icon": "painless"
+      },
+      {
+        "title": "Comfortable Patient Experience",
+        "description": "From consultation to follow-up, our team prioritizes gentle care, honest communication, and a calm clinic environment that helps patients feel at ease.",
+        "icon": "comfort"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What Our Patients Say",
+    "subtitle": "Real experiences from families who trusted us for comfortable treatment, clear guidance, and results they can smile about.",
+    "summary": {
+      "eyebrow": "Patient Stories",
+      "businessName": "[CLINIC_NAME]",
+      "platform": "Google",
+      "reviewCountText": "3 Lakh+ verified ratings",
+      "averageRatingText": "Average rating of 4.9",
+      "badgeLabel": "Top Rated",
+      "note": "Patients consistently mention painless treatment, clear explanations, and a welcoming clinic experience.",
+      "poweredByText": "powered by Google",
+      "ctaLabel": "Review us on Google",
+      "reviewUrl": "https://google.com"
+    },
+    "autoplayMs": 5200,
+    "reviews": [
+      {
+        "name": "Patient A",
+        "rating": 5,
+        "review": "I had severe tooth pain and Dr. [LAST_NAME] treated it with a painless root canal. The clinic is clean, modern, and the staff is very friendly."
+      },
+      {
+        "name": "Patient B",
+        "rating": 5,
+        "review": "The treatment was smooth and the doctor explained every step clearly."
+      },
+      {
+        "name": "Patient C",
+        "rating": 4,
+        "review": "Great clinic atmosphere and excellent follow-up support."
+      }
+    ],
+    "videoTitle": "Video Testimonials",
+    "videos": [
+      {
+        "title": "Patient Story",
+        "youtubeEmbedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+      }
+    ]
+  },
+  "appointment": {
+    "title": "Book Your Dental Appointment Today",
+    "subtitle": "Schedule your visit in less than 30 seconds.",
+    "callCtaLabel": "Call to Book Instantly",
+    "callCtaHint": "Prefer speaking with our team? Call now for immediate booking assistance.",
+    "imagePlaceholderLabel": "/images/nurse_image_placeholder.jpg",
+    "collectionName": "appointments",
+    "fields": {
+      "nameLabel": "Name",
+      "phoneLabel": "Phone",
+      "dateLabel": "Preferred Date",
+      "serviceLabel": "Service",
+      "servicePlaceholder": "Select a service",
+      "submitLabel": "Book Appointment",
+      "submittingLabel": "Submitting..."
+    },
+    "successMessage": "Your appointment request has been received. Our clinic will contact you shortly.",
+    "errorMessage": "Unable to submit now. Please try again shortly."
+  },
+  "contact": {
+    "title": "Visit Our Clinic",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email"
+  },
+  "footer": {
+    "quickLinksTitle": "Quick Links",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "whatsappCtaLabel": "Chat on WhatsApp",
+    "socialTitle": "Follow Us",
+    "copyrightTemplate": "(c) [YEAR] [CLINIC_NAME]. All Rights Reserved."
+  },
+  "socialLinks": [
+    { "label": "Instagram", "href": "https://instagram.com/[CLINIC_NAME]" },
+    { "label": "Facebook", "href": "https://facebook.com/[CLINIC_NAME]" },
+    { "label": "YouTube", "href": "https://youtube.com/@[CLINIC_NAME]" }
+  ],
+  "ui": {
+    "header": {
+      "callNowLabel": "Call Now",
+      "whatsappLabel": "WhatsApp",
+      "menuOpenLabel": "Open menu",
+      "menuCloseLabel": "Close menu"
+    },
+    "floatingCtas": {
+      "callLabel": "Call Now",
+      "whatsappLabel": "Chat on WhatsApp"
+    },
+    "about": {
+      "title": "Meet Your Dentist"
+    },
+    "services": {
+      "title": "Committed to Excellence",
+      "allPageTitle": "All Dental Treatments",
+      "ctaTitle": "All Treatments",
+      "ctaLabel": "View All Services",
+      "ctaHref": "/services",
+      "cardCtaLabel": "Enquire on WhatsApp",
+      "whatsappMessageTemplate": "Hi, I would like to know more about [SERVICE_NAME]. Please share details.",
+      "previewCount": 6
+    },
+    "gallery": {
+      "viewCaseLabel": "View Case",
+      "closeLabel": "Close"
+    }
+  }
+}
